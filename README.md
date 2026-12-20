@@ -1,1 +1,5 @@
-# CS-305-Software-Security
+# CS 305 Software Security
+
+Artemis Financial is a consulting company that creates financial plans for its customers. The company wanted its web application updated to transfer customer information more securely. I found security issues in older dependencies and added a SHA-512 checksum, HTTPS, and a self-signed certificate. Secure coding matters because it protects customer information, helps a company avoid security problems, and maintains trust. The most challenging part for me was setting up the certificate and running Dependency-Check, but both helped me better understand how security testing works.
+
+I added layers of security by using a checksum to verify data, HTTPS to protect communication, and a certificate to identify the server. In the future, I would use Dependency-Check, manual code reviews, testing, and updated vulnerability information to decide what needs to be fixed. I tested the application, checked the HTTPS page, reviewed the code, and ran Dependency-Check again after making my changes. Eclipse, Maven, Java Keytool, SHA-512, and OWASP Dependency-Check are tools and practices I can use again in future projects. I could show employers the completed security report and refactored application as examples of my experience with secure coding and software testing.
